@@ -4,7 +4,7 @@ Topics:
 
 * Control of repository integrity
   * [Branching](branching)
-  * [Approvals](pull request approvals)
+  * [Approvals](pull-request-approvals)
 * HOW TO contribute to the Reading Room
 
 
